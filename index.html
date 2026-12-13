@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Бухгалтер на полное ведение: ИП и ООО</title>
+<meta name="claude:search" content="Сайт-визитка частного бухгалтера, который берёт ИП и организации на полное бухгалтерское ведение. На странице услуги, примерные тарифы, этапы работы, ответы на частые вопросы и кнопки связи через Max, Telegram и WhatsApp. Оформление в тёмно-синих и оранжевых тонах. Другие названия: бухгалтерское обслуживание, бухгалтерский аутсорсинг.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f8fb;--surface:#fff;--ink:#0f2a43;--muted:#52667a;--accent:#e85d04;--accent-ink:#fff;--line:#dbe3ec;--deep:#0f2a43;--deep-ink:#f6f8fb;--soft:#fff1e6;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1b2b;--surface:#12293f;--ink:#eef3f8;--muted:#9fb3c6;--accent:#ff8a3d;--accent-ink:#1a0f06;--line:#223d57;--deep:#12293f;--deep-ink:#eef3f8;--soft:#2a2118;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1b2b;--surface:#12293f;--ink:#eef3f8;--muted:#9fb3c6;--accent:#ff8a3d;--accent-ink:#1a0f06;--line:#223d57;--deep:#12293f;--deep-ink:#eef3f8;--soft:#2a2118;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+h1,h2,h3{font-family:Unbounded,Manrope,system-ui,sans-serif;font-weight:600;line-height:1.2;margin:0}
+h1{font-size:clamp(28px,5.4vw,50px);max-width:16em}
+h2{font-size:clamp(23px,3.6vw,34px);margin-bottom:12px}
+h3{font-size:18px;font-weight:500}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.lead{color:var(--muted);max-width:40em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0}
+.brand{font-family:Unbounded,Manrope,sans-serif;font-weight:600;font-size:17px;text-decoration:none}
+.brand b{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--accent);background:var(--accent);color:var(--accent-ink);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.hero{background:var(--deep);color:var(--deep-ink);border-radius:0 0 36px 36px;padding-bottom:56px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero header .brand{color:var(--deep-ink)}
+.hero p.lead{color:#c3d1de;margin:18px 0 26px;font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.ledger{background:var(--surface);color:var(--ink);border-radius:20px;padding:22px 22px 12px;box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.ledger h3{font-size:16px;margin-bottom:4px}
+.ledger small{color:var(--muted)}
+.ledger ul{list-style:none;margin:14px 0 0;padding:0}
+.ledger li{display:flex;gap:12px;align-items:center;padding:11px 0;border-top:1px dashed var(--line);font-size:15px}
+.tick{flex:none;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-size:13px;font-weight:700}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:28px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card p{color:var(--muted);margin:8px 0 0;font-size:15.5px}
+.plans{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.plan{display:flex;flex-direction:column}
+.plan.main{border:2px solid var(--accent);background:var(--soft)}
+.price{font-family:Unbounded,Manrope,sans-serif;font-weight:600;font-size:28px;margin:10px 0 2px}
+.price span{font-family:Manrope,sans-serif;font-size:15px;font-weight:500;color:var(--muted)}
+.plan ul{margin:14px 0 0;padding:0;list-style:none;font-size:15.5px}
+.plan li{padding:6px 0 6px 26px;position:relative}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
+.note{margin-top:20px;color:var(--muted);font-size:15px}
+.extras{margin-top:22px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:6px 22px}
+.extras div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+.extras div:first-child{border-top:0}
+.extras b{white-space:nowrap}
+.steps{counter-reset:s;display:grid;gap:14px;margin-top:26px;padding:0;list-style:none}
+.steps li{counter-increment:s;display:flex;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.steps li::before{content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:var(--deep);color:var(--deep-ink);display:grid;place-items:center;font-weight:700}
+.steps p{margin:2px 0 0;color:var(--muted);font-size:15.5px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-top:12px}
+summary{cursor:pointer;font-weight:700}
+details p{margin:10px 0 0;color:var(--muted);font-size:15.5px}
+.contact{background:var(--deep);color:var(--deep-ink);border-radius:36px 36px 0 0;padding:60px 0 44px;text-align:center}
+.contact h2{margin-inline:auto;max-width:18em}
+.contact .lead{color:#c3d1de;margin:0 auto 26px}
+.contact .cta{justify-content:center}
+.max{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;border:2px dashed currentColor;background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer}
+.num{margin-top:22px;font-size:20px;font-weight:700}
+.small{font-size:14px;color:#9fb3c6;margin-top:10px}
+.free{background:var(--soft);border:2px solid var(--accent);border-radius:24px;padding:28px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.free h2{margin-bottom:6px;font-size:clamp(20px,3vw,28px)}
+.free p{margin:0;color:var(--muted);max-width:36em}
+.nds-note{margin-top:18px;font-size:14px;color:var(--muted)}
+.duo{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.photo{margin:0}
+.photo svg{display:block;width:100%;height:auto;border:6px solid var(--surface);border-radius:24px;box-shadow:12px 12px 0 var(--accent);overflow:hidden;background:var(--soft)}
+.wall{fill:var(--soft)}.desk{fill:var(--surface)}
+.sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-1.8deg)}50%{transform:rotate(1.8deg)}}
+.flower{transform-box:fill-box;transform-origin:50% 50%}
+.contact-cactus:not(.bloom) .flower{transform:scale(0)}
+.contact-cactus.bloom .flower{animation:bloom 1.2s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes bloom{from{transform:scale(0)}to{transform:scale(1)}}
+.contact-cactus{display:block;margin:0 auto 6px;width:130px;height:auto}
+.idea{font-weight:700;color:#ffd7b8;margin:0 0 18px}
+@media (prefers-reduced-motion:reduce){.sway{animation:none}.contact-cactus .flower{transform:none!important;animation:none!important}}
+@media (max-width:820px){.duo{grid-template-columns:1fr;gap:32px}}
+@media (max-width:820px){.hero .wrap{grid-template-columns:1fr}section{padding:48px 0}.extras div{flex-direction:column;gap:2px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="hero">
+<div class="wrap" style="display:block"><header><a class="brand" href="#top">Бухгалтер<b>.</b>онлайн</a><a class="btn ghost" href="#contact">Написать мне</a></header></div>
+<div class="wrap" id="top">
+<div>
+<h1>Ведение бухгалтерии под ключ для ИП и организаций</h1>
+<p class="lead">Беру компании на полное ведение: учёт, налоги, зарплата и отчётность в срок. Вы занимаетесь бизнесом, а за цифры и сроки отвечаю я.</p>
+<div class="cta"><a class="btn" href="#contact">Бесплатно проверить учёт</a><a class="btn ghost" href="#prices">Смотреть цены</a></div>
+</div>
+<aside class="ledger" aria-label="Что входит в закрытие месяца">
+<h3>Закрытие месяца</h3><small>Что я делаю каждый месяц за вас</small>
+<ul>
+<li><span class="tick">✓</span>Разношу банковскую выписку</li>
+<li><span class="tick">✓</span>Проверяю первичку и счета-фактуры</li>
+<li><span class="tick">✓</span>Считаю налоги и взносы</li>
+<li><span class="tick">✓</span>Сдаю отчётность до дедлайна</li>
+<li><span class="tick">✓</span>Присылаю вам итоги простым языком</li>
+</ul>
+</aside>
+</div>
+</div>
+
+<section>
+<div class="wrap duo">
+<div>
+<h2>Порядок в цифрах, спокойствие в бизнесе</h2>
+<p class="lead">Беру на себя бумаги, сроки и расчёты. Вы получаете понятные итоги и занимаетесь тем, что приносит доход.</p>
+<a class="btn" href="#prices">Смотреть цены</a>
+</div>
+<figure class="photo"><svg viewBox="0 0 520 420" role="img" aria-label="Иллюстрация: рабочий стол бухгалтера с ноутбуком, калькулятором, ежедневником, кактусом и женскими руками">
+<defs><g id="hand"><rect x="-24" y="44" width="48" height="80" rx="12" fill="#fff"/><rect x="-25" y="38" width="50" height="12" rx="6" fill="#e6edf4"/><rect x="-24" y="33" width="48" height="4" rx="2" fill="#f2b84b"/>
+<g fill="#f1c9a9"><rect x="-22" y="0" width="44" height="42" rx="18"/><rect x="-21" y="-26" width="9" height="38" rx="4.5"/><rect x="-10" y="-33" width="9" height="45" rx="4.5"/><rect x="1" y="-30" width="9" height="42" rx="4.5"/><rect x="12" y="-22" width="9" height="34" rx="4.5"/><rect x="20" y="8" width="9" height="30" rx="4.5" transform="rotate(-30 22 10)"/></g>
+<g fill="#ff6a13"><ellipse cx="-16.5" cy="-21" rx="3.6" ry="5"/><ellipse cx="-5.5" cy="-28" rx="3.6" ry="5"/><ellipse cx="5.5" cy="-25" rx="3.6" ry="5"/><ellipse cx="16.5" cy="-17" rx="3.6" ry="5"/></g></g></defs>
+<rect class="wall" width="520" height="420"/><rect class="desk" y="206" width="520" height="214"/>
+<rect x="60" y="40" width="230" height="150" rx="12" fill="#1d3a57"/><rect x="70" y="50" width="210" height="130" rx="6" fill="#0f2a43"/><rect x="88" y="150" width="18" height="40" rx="3" fill="#8fb4d6"/><rect x="118" y="120" width="18" height="70" rx="3" fill="#ff8a3d"/><rect x="148" y="138" width="18" height="52" rx="3" fill="#8fb4d6"/><rect x="178" y="98" width="18" height="92" rx="3" fill="#ff8a3d"/><rect x="208" y="114" width="18" height="76" rx="3" fill="#8fb4d6"/><rect x="238" y="82" width="18" height="108" rx="3" fill="#ff8a3d"/><rect x="40" y="190" width="270" height="16" rx="8" fill="#2b4660"/>
+<g transform="translate(410 200)">
+<path d="M-26 -34h52l-6 34h-40z" fill="#dfe7ef"/><rect x="-29" y="-42" width="58" height="11" rx="5" fill="#c5d2e0"/>
+<g class="sway"><rect x="-36" y="-106" width="16" height="42" rx="8" fill="#3c9d6e"/><rect x="-30" y="-74" width="26" height="15" rx="7.5" fill="#3c9d6e"/>
+<rect x="20" y="-98" width="16" height="36" rx="8" fill="#3c9d6e"/><rect x="6" y="-66" width="26" height="15" rx="7.5" fill="#3c9d6e"/>
+<rect x="-14" y="-124" width="28" height="90" rx="14" fill="#47ad7b"/>
+<path d="M0 -116v74M-7 -112v66M7 -112v66" stroke="#2f8059" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M-18 -90l-5-2M18 -80l5-2M-18 -62l-5 1M18 -52l5 1M-28 -98l-4-3M28 -90l4-3" stroke="#e9f3ec" stroke-width="1.6" stroke-linecap="round"/>
+<g class="flower " transform="translate(0 -128)"><g fill="#ff7aa8"><circle cx="0" cy="-8" r="6"/><circle cx="8" cy="-2" r="6"/><circle cx="5" cy="7" r="6"/><circle cx="-5" cy="7" r="6"/><circle cx="-8" cy="-2" r="6"/></g><circle r="4" fill="#ffd04a"/></g></g></g>
+<rect x="290" y="236" width="200" height="150" rx="12" fill="#f4f7fa" stroke="#cfd9e3" stroke-width="2"/><path d="M322 270h150" stroke="#cfd9e3" stroke-width="2"/><path d="M322 292h150" stroke="#cfd9e3" stroke-width="2"/><path d="M322 314h150" stroke="#cfd9e3" stroke-width="2"/><path d="M322 336h150" stroke="#cfd9e3" stroke-width="2"/><path d="M322 358h150" stroke="#cfd9e3" stroke-width="2"/><path d="M322 262c14-8 22 8 36 0s22 8 36 0" stroke="#0f2a43" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<rect x="50" y="236" width="120" height="160" rx="14" fill="#2b3a4a"/><rect x="62" y="248" width="96" height="30" rx="5" fill="#b8e0c9"/><text x="150" y="270" text-anchor="end" font-family="Manrope,Arial,sans-serif" font-size="17" font-weight="700" fill="#12392a">12 480</text><circle cx="80" cy="302" r="9" fill="#cfd9e3"/><circle cx="110" cy="302" r="9" fill="#cfd9e3"/><circle cx="140" cy="302" r="9" fill="#cfd9e3"/><circle cx="80" cy="326" r="9" fill="#cfd9e3"/><circle cx="110" cy="326" r="9" fill="#cfd9e3"/><circle cx="140" cy="326" r="9" fill="#cfd9e3"/><circle cx="80" cy="350" r="9" fill="#cfd9e3"/><circle cx="110" cy="350" r="9" fill="#cfd9e3"/><circle cx="140" cy="350" r="9" fill="#cfd9e3"/><circle cx="80" cy="374" r="9" fill="#cfd9e3"/><circle cx="110" cy="374" r="9" fill="#cfd9e3"/><circle cx="140" cy="374" r="9" fill="#ff8a3d"/>
+<use href="#hand" transform="translate(112 372) rotate(-6)"/>
+<g transform="translate(420 392) rotate(-28)"><use href="#hand"/></g>
+<path d="M404 372l-44-56" stroke="#e8590c" stroke-width="6" stroke-linecap="round"/><path d="M360 316l-5-6" stroke="#0f2a43" stroke-width="4" stroke-linecap="round"/>
+</svg></figure>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>С чем я работаю</h2>
+<p class="lead">Подходит и небольшому бизнесу, и компании с большим документооборотом. Объём и сложность влияют только на тариф.</p>
+<div class="grid">
+<div class="card"><h3>ИП и самозанятые</h3><p>УСН, патент, взносы и декларации без штрафов и забытых сроков.</p></div>
+<div class="card"><h3>ООО на УСН</h3><p>Полное ведение, первичные документы, зарплата и кадровый учёт, отчётность в ИФНС, СФР и статистику.</p></div>
+<div class="card"><h3>ООО на ОСНО</h3><p>НДС, налог на прибыль, книги покупок и продаж, сверки с контрагентами.</p></div>
+<div class="card"><h3>СБИС и 1С</h3><p>Веду учёт в 1С и работаю в СБИС: отчётность, электронный документооборот, подписание и обмен документами онлайн.</p></div>
+</div>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="wrap">
+<h2>НДС на УСН в 2026 году: коснётся ли вас?</h2>
+<p class="lead">Базовая ставка НДС выросла до 22%. Освобождение на упрощёнке сохраняется, пока доход не превысил 20 млн рублей. Разберу вашу ситуацию и скажу, что делать.</p>
+<div class="grid">
+<div class="card"><h3>Доход до 20 млн ₽</h3><p>Вы освобождены от НДС, но доход нужно отслеживать в течение года, чтобы не пропустить порог.</p></div>
+<div class="card"><h3>Порог превышен</h3><p>НДС появляется с первого числа следующего месяца. Я помогу выбрать ставку: стандартную с вычетом входного НДС или пониженную 5–7% без вычетов.</p></div>
+<div class="card"><h3>Вы близко к порогу</h3><p>Посчитаю выручку, покажу, когда вы подойдёте к лимиту, и подскажу, как подготовиться заранее.</p></div>
+</div>
+<p class="nds-note">Правила меняются, поэтому актуальные условия уточняю на дату обращения.</p>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="wrap">
+<div class="free">
+<div><h2>Бесплатно проверю ваш учёт</h2><p>Напишите мне в мессенджер, я посмотрю текущее состояние учёта и скажу, где вижу риски. Без обязательств.</p></div>
+<a class="btn" href="#contact">Написать мне</a>
+</div>
+</div>
+</section>
+
+<section id="prices" style="padding-top:0">
+<div class="wrap">
+<h2>Стоимость в месяц</h2>
+<p class="lead">Ориентировочные цены на полное ведение. Точную сумму называю после короткого разговора о вашем объёме операций.</p>
+<div class="grid plans">
+<div class="card plan"><h3>ИП</h3><div class="price">от 6 000 ₽<span> / мес</span></div><p>УСН или патент, без сотрудников</p>
+<ul><li>До 20 операций в месяц</li><li>Расчёт налогов и взносов</li><li>Декларации и уведомления</li><li>Ответы на вопросы в мессенджере</li></ul></div>
+<div class="card plan main"><h3>ООО на УСН</h3><div class="price">от 15 000 ₽<span> / мес</span></div><p>Самый частый выбор для малого бизнеса</p>
+<ul><li>До 50 операций в месяц</li><li>Первичка и закрывающие документы</li><li>Отчётность во все органы</li><li>Учёт в 1С, документы в СБИС</li></ul></div>
+<div class="card plan"><h3>ООО на ОСНО</h3><div class="price">от 20 000 ₽<span> / мес</span></div><p>Для компаний с НДС и большим оборотом</p>
+<ul><li>НДС и налог на прибыль</li><li>Книги покупок и продаж</li><li>Сверки и работа с контрагентами</li><li>Цена зависит от числа операций</li></ul></div>
+</div>
+<div class="extras">
+<div><span>Нулевая отчётность (без деятельности), отдельно от полного ведения</span><b>от 5 000 ₽</b></div>
+<div><span>Расчёт зарплаты и отчётность по сотрудникам</span><b>+1 000 ₽ за человека</b></div>
+<div><span>Восстановление или постановка учёта</span><b>от 15 000 ₽</b></div>
+<div><span>Разовая консультация</span><b>2 000 ₽ в час</b></div>
+</div>
+<p class="note">Цены указаны без учёта сервисов (СБИС, ЭДО, ЭЦП, лицензии 1С): их оплачивает компания. Работаю по договору.</p>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="wrap">
+<h2>Как мы начнём</h2>
+<ol class="steps">
+<li><div><h3>Знакомство</h3><p>Вы пишете в мессенджер, я задаю вопросы про вид деятельности, систему налогообложения и объём операций.</p></div></li>
+<li><div><h3>Оценка и договор</h3><p>Называю точную стоимость, подписываем договор, я получаю доступы и документы.</p></div></li>
+<li><div><h3>Наведение порядка</h3><p>Проверяю текущий учёт, нахожу ошибки и риски, говорю, что исправить в первую очередь.</p></div></li>
+<li><div><h3>Ведение каждый месяц</h3><p>Работаю по графику, в конце месяца присылаю короткий итог: налоги, сроки, что нужно от вас.</p></div></li>
+</ol>
+<h2 style="margin-top:48px">Мои обязательства</h2>
+<div class="grid">
+<div class="card"><h3>Отвечаю в течение рабочего дня</h3><p>Вы всегда знаете, что вопрос не потерялся: даю ответ или называю срок, когда он будет.</p></div>
+<div class="card"><h3>Не пропадаю</h3><p>О своём отпуске предупреждаю заранее и обеспечиваю подстраховку, чтобы ваша отчётность не страдала.</p></div>
+<div class="card"><h3>Напоминаю о сроках</h3><p>Веду календарь отчётности по каждой организации и заранее сообщаю, что нужно от вас.</p></div>
+</div>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="wrap">
+<h2>Частые вопросы</h2>
+<details><summary>Как мы общаемся?</summary><p>Только в мессенджерах: Max, Telegram или WhatsApp. Так все договорённости остаются в переписке, а вам не нужно подстраиваться под звонки.</p></details>
+<details><summary>Работаете удалённо?</summary><p>Да, полностью онлайн. Документы получаю и отправляю в электронном виде, это удобно для организаций из любого города.</p></details>
+<details><summary>Что, если у меня уже есть бухгалтер или учёт запущен?</summary><p>Я проверю текущее состояние учёта, укажу на ошибки и аккуратно приму ведение. Ничего не нужно начинать с нуля.</p></details>
+<details><summary>Что делать с бумажными документами?</summary><p>Основная работа идёт онлайн, но если у вас остались бумажные документы, при необходимости я приеду в офис и заберу их. Условия выезда обсудим заранее.</p></details>
+<details><summary>Как вы отвечаете за сроки?</summary><p>Веду календарь отчётности по каждому клиенту и напоминаю заранее, что нужно подготовить с вашей стороны.</p></details>
+</div>
+</section>
+
+<div class="contact" id="contact">
+<div class="wrap">
+<svg class="contact-cactus" viewBox="-60 -190 120 200" role="img" aria-label="Кактус с цветком"><g transform="translate(0 0)">
+<path d="M-26 -34h52l-6 34h-40z" fill="#dfe7ef"/><rect x="-29" y="-42" width="58" height="11" rx="5" fill="#c5d2e0"/>
+<g class="sway"><rect x="-36" y="-106" width="16" height="42" rx="8" fill="#3c9d6e"/><rect x="-30" y="-74" width="26" height="15" rx="7.5" fill="#3c9d6e"/>
+<rect x="20" y="-98" width="16" height="36" rx="8" fill="#3c9d6e"/><rect x="6" y="-66" width="26" height="15" rx="7.5" fill="#3c9d6e"/>
+<rect x="-14" y="-124" width="28" height="90" rx="14" fill="#47ad7b"/>
+<path d="M0 -116v74M-7 -112v66M7 -112v66" stroke="#2f8059" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M-18 -90l-5-2M18 -80l5-2M-18 -62l-5 1M18 -52l5 1M-28 -98l-4-3M28 -90l4-3" stroke="#e9f3ec" stroke-width="1.6" stroke-linecap="round"/>
+<g class="flower " transform="translate(0 -128)"><g fill="#ff7aa8"><circle cx="0" cy="-8" r="6"/><circle cx="8" cy="-2" r="6"/><circle cx="5" cy="7" r="6"/><circle cx="-5" cy="7" r="6"/><circle cx="-8" cy="-2" r="6"/></g><circle r="4" fill="#ffd04a"/></g></g></g></svg>
+<p class="idea">Колючки пусть будут у кактуса. В вашем учёте их не будет.</p>
+<h2>Напишите, и я назову стоимость для вашей организации</h2>
+<p class="lead">Расскажите коротко: форма (ИП или ООО), система налогообложения и сколько примерно операций в месяц.</p>
+<div class="cta">
+<a class="btn" href="https://wa.me/79506156915" target="_blank" rel="noopener">WhatsApp</a>
+<a class="btn" href="https://t.me/+79506156915" target="_blank" rel="noopener">Telegram</a>
+<button class="max" id="maxbtn" type="button">Max: скопировать номер</button>
+</div>
+<div class="num" id="maxmsg" role="status" style="font-size:16px;min-height:1.6em"></div>
+<p class="small">Принимаю обращения только в Max, Telegram и WhatsApp. Звонки не принимаю.</p>
+</div>
+</div>
+<script>
+const b=document.getElementById('maxbtn'),m=document.getElementById('maxmsg'),n='+79506156915';
+b.addEventListener('click',async()=>{let ok=false;try{await navigator.clipboard.writeText(n);ok=true}catch(e){try{const t=document.createElement('textarea');t.value=n;document.body.appendChild(t);t.select();ok=document.execCommand('copy');t.remove()}catch(e2){}}
+m.textContent=ok?'Номер скопирован. Откройте Max, вставьте его в поиск и напишите мне.':'Не получилось скопировать. Напишите мне в WhatsApp или Telegram.'});
+</script>
+<script>
+(function(){var c=document.querySelector('.contact-cactus');if(!c)return;
+if('IntersectionObserver' in window){new IntersectionObserver(function(e,o){e.forEach(function(x){if(x.isIntersecting){c.classList.add('bloom');o.disconnect()}})},{threshold:.6}).observe(c)}else{c.classList.add('bloom')}})();
+</script>
+</body>
+</html>
